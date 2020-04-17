@@ -1,1 +1,1 @@
-Welcome to the Project.001 wiki!
+Welcome to the Home wiki!
